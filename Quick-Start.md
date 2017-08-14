@@ -1,6 +1,6 @@
 Video Tutorial
 
-[![](images/quickstart_video.png)](https://youtu.be/Af-0rHRiKIY "Quick Start")
+[![](images/quickstart_video.png)](https://youtu.be/N6kfXteonfI "Quick Start")
 
 In this guide, you can learn the basic steps to create shader using **2D Effects Creator** and the steps for using it on your scene object.
 
